@@ -37,6 +37,8 @@
     "vitest": "5.1.2"
   },
   "overrides": {
-    "fflate": "0.7.5"
+    "fflate": "0.7.5",
+    "domutils": "^4.1.2",
+    "css-what": "^8.1.0"
   }
 }
